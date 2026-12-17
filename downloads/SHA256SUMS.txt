@@ -1,0 +1,2 @@
+03526c74f49b9f481c0e442588e7cbeadf285c6dc6cc26ddc565e0cc216b1fc6  Sekret.exe
+12d3ca3299d6bfd20719fdf0803bb1842d3d0bf0794768c1047aad9555d7afd8  Sekret-Windows-x64.zip

@@ -1,0 +1,11 @@
+*.txt text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+*.cs text eol=lf
+*.ps1 text eol=crlf
+*.md text eol=lf
+*.cjs text eol=lf
+*.png binary
+*.gif binary
+*.exe binary
+*.zip binary
