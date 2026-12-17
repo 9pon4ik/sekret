@@ -4,6 +4,7 @@
 !/.gitattributes
 !/README.md
 !/build.ps1
+!/build.cmd
 !/test.ps1
 !/assets/
 !/downloads/
@@ -12,6 +13,7 @@
 /assets/*
 !/assets/play.gif
 !/assets/sekret.png
+!/assets/Sekret.ico
 /downloads/*
 !/downloads/Sekret.exe
 !/downloads/Sekret-Windows-x64.zip
